@@ -1,0 +1,31 @@
+status out=1 cc=0 cv=1 uV=11999860 uA=45 setUv=11999943 setUa=599999 inMv=14784 heatsink=25 fanPermille=0 fanRpm=1028 faults=0x00
+link live /home/dominic/repos/kvasir_work/psu302/build/rtt_log/psu302_sanitize/duplex.0.sock
+sent set 12.0000 V, 0.8000 A
+ack code=ok
+sent output on
+ack code=ok
+status out=1 cc=0 cv=1 uV=11999901 uA=19 setUv=11999943 setUa=800010 inMv=14909 heatsink=25 fanPermille=0 fanRpm=1027 faults=0x00
+status out=1 cc=0 cv=1 uV=11999928 uA=27 setUv=11999943 setUa=800010 inMv=14909 heatsink=25 fanPermille=0 fanRpm=1027 faults=0x00
+status out=1 cc=0 cv=1 uV=11999918 uA=21 setUv=11999943 setUa=800010 inMv=14909 heatsink=25 fanPermille=0 fanRpm=1019 faults=0x00
+status out=1 cc=0 cv=1 uV=11999943 uA=36 setUv=11999943 setUa=800010 inMv=14909 heatsink=25 fanPermille=0 fanRpm=1019 faults=0x00
+status out=1 cc=0 cv=1 uV=11999954 uA=33 setUv=11999943 setUa=800010 inMv=14532 heatsink=25 fanPermille=0 fanRpm=1020 faults=0x00
+status out=1 cc=0 cv=1 uV=11999874 uA=494383 setUv=11999943 setUa=800010 inMv=14514 heatsink=25 fanPermille=0 fanRpm=1020 faults=0x00
+status out=1 cc=0 cv=1 uV=11999833 uA=494229 setUv=11999943 setUa=800010 inMv=14514 heatsink=25 fanPermille=0 fanRpm=1020 faults=0x00
+status out=1 cc=0 cv=1 uV=11999883 uA=494215 setUv=11999943 setUa=800010 inMv=14514 heatsink=25 fanPermille=0 fanRpm=1020 faults=0x00
+status out=1 cc=0 cv=1 uV=11999966 uA=494451 setUv=11999943 setUa=800010 inMv=13508 heatsink=25 fanPermille=0 fanRpm=1020 faults=0x00
+status out=1 cc=0 cv=1 uV=11999946 uA=494349 setUv=11999943 setUa=800010 inMv=13508 heatsink=25 fanPermille=0 fanRpm=1019 faults=0x00
+status out=1 cc=0 cv=1 uV=11999946 uA=494349 setUv=11999943 setUa=800010 inMv=13508 heatsink=25 fanPermille=0 fanRpm=1019 faults=0x00
+status out=1 cc=0 cv=1 uV=11999861 uA=494209 setUv=11999943 setUa=800010 inMv=12987 heatsink=25 fanPermille=0 fanRpm=1018 faults=0x00
+status out=1 cc=0 cv=1 uV=11999861 uA=494209 setUv=11999943 setUa=800010 inMv=12987 heatsink=25 fanPermille=0 fanRpm=1018 faults=0x00
+status out=1 cc=0 cv=1 uV=11999881 uA=494419 setUv=11999943 setUa=800010 inMv=13005 heatsink=25 fanPermille=0 fanRpm=1021 faults=0x00
+status out=1 cc=0 cv=1 uV=11999881 uA=494419 setUv=11999943 setUa=800010 inMv=13005 heatsink=25 fanPermille=0 fanRpm=1021 faults=0x00
+status out=1 cc=0 cv=1 uV=11999925 uA=494396 setUv=11999943 setUa=800010 inMv=12898 heatsink=25 fanPermille=0 fanRpm=1028 faults=0x00
+status out=1 cc=0 cv=1 uV=11999851 uA=494342 setUv=11999943 setUa=800010 inMv=12898 heatsink=25 fanPermille=0 fanRpm=1028 faults=0x00
+status out=1 cc=0 cv=1 uV=11999926 uA=494468 setUv=11999943 setUa=800010 inMv=12898 heatsink=25 fanPermille=0 fanRpm=1031 faults=0x00
+status out=1 cc=0 cv=0 uV=11997165 uA=494289 setUv=11999943 setUa=800010 inMv=12790 heatsink=25 fanPermille=0 fanRpm=1031 faults=0x00
+status out=1 cc=0 cv=0 uV=11996401 uA=494399 setUv=11999943 setUa=800010 inMv=12790 heatsink=25 fanPermille=0 fanRpm=1030 faults=0x00
+status out=1 cc=0 cv=0 uV=11999980 uA=494482 setUv=11999943 setUa=800010 inMv=12790 heatsink=25 fanPermille=0 fanRpm=1030 faults=0x00
+status out=1 cc=0 cv=0 uV=11998205 uA=494367 setUv=11999943 setUa=800010 inMv=12700 heatsink=25 fanPermille=0 fanRpm=1030 faults=0x00
+status out=1 cc=0 cv=0 uV=11892499 uA=494599 setUv=11999943 setUa=800010 inMv=12682 heatsink=25 fanPermille=0 fanRpm=1030 faults=0x00
+status out=1 cc=0 cv=0 uV=11892312 uA=494459 setUv=11999943 setUa=800010 inMv=12682 heatsink=25 fanPermille=0 fanRpm=1027 faults=0x00
+status out=1 cc=0 cv=1 uV=11993516 uA=282315 setUv=11999943 setUa=800010 inMv=12754 heatsink=25 fanPermille=0 fanRpm=1027 faults=0x00
