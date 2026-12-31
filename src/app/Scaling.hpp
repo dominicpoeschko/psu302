@@ -2,7 +2,7 @@
 // From physical units to the converters' codes and back, with the board's calibration. All in
 // integers (microvolts, microamps, parts per million): exact, the same on the host and the target.
 //
-// The signal chain (EAGLE schematic, old_bare/208_linear_powersupply):
+// The signal chain (EAGLE schematic, psu302_hw):
 // - reference: LTC6652-4.096 (IC6) feeds both LTC2641 REF pins and both LTC2401 FSSET pins.
 // - voltage: the sense amplifier is an LT5400-8 matched-resistor difference amplifier (R18) with
 //   gain 1/9: V_SENSE = Vout / 9. The DAC sets V_SENSE's target, the ADC reads V_SENSE.

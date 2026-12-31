@@ -1,9 +1,8 @@
 # psu302
 
 The firmware of the 302 PSU channel module - a linear lab supply channel, 0-32 V / 0-5 A, STM32F413RG
-- on Kvasir. It replaces the board's STM32CubeMX bring-up firmware (`~/repos/302_psu`, "hw_test")
-and its PC tool (`old_bare/104_psucontrol`); the hardware is `old_bare/208_linear_powersupply`
-(EAGLE), the design is described in `old_bare/402_master_psu`.
+- on Kvasir. It replaces the board's STM32CubeMX bring-up firmware ("hw_test") and its PC
+tool; the hardware is [psu302_hw](https://github.com/dominicpoeschko/psu302_hw) (EAGLE).
 
 ## What the board does, and what the firmware does
 
@@ -103,3 +102,7 @@ Changed on the way, against the old firmware and tool:
 The firmware images are not built in CI yet (needs the `kvasirio/stm32f413` docker image, which
 needs `chip_stm32f413` on GitHub). The repository has no commit yet: the git version header warns
 "git not found" until the first one.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

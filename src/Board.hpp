@@ -1,6 +1,6 @@
 #pragma once
 // The 302 PSU channel module: STM32F413RGT6 (LQFP64, IC10), 8 MHz crystal Q1. Pins from the EAGLE
-// schematic (old_bare/208_linear_powersupply.git, linear_powersupply.sch) and the CubeMX project
+// schematic (psu302_hw, linear_powersupply.sch) and the CubeMX project
 // the board was brought up with (~/repos/302_psu, hw_test.ioc). Alternate functions from DS11581
 // Rev 7 Table 12 "STM32F413xG/H alternate functions" (PDF pages 66-72), each one checked there.
 #include "chip/Io.hpp"
