@@ -33,6 +33,13 @@ learn here, dated, same turn.
   from pin 4: 4.75-5.25 V, abs. max 6 V, up to 73 mA dominant into 60 ohm, 8-12 mA recessive (ISO1050 data sheet 6.3 /
   supply table, ~/datasheeds/other/ISO1050.*). GND2 isolated from GND; no termination. MCU: CAN1 PB8 RX / PB9 TX (AF8)
   via R82/R83.
+- **Never a 1:1 cable between X5 and psu_hmi's J3** (2026-12-29): same order (GND, CANL, CANH), but J3 pin 4 is the panel's
+  +12 V input and X5 pin 4 the ISO1050's 5 V (abs. max 6 V). IC30 got 12 V that day (dominic). Seen with 09_can: frames received,
+  own ones never on the bus, `lec 5` (sends dominant, reads recessive), bus-off in a loop. Afterwards, X5 unplugged: RXD
+  (PB8) stays high against the MCU's pull-down (GPIOB PUPDR 0x4002040C = 0x60100, IDR bit 8), so side 1 still drives.
+  **IC30 survived**: with 5.0 V back on pin 4 09_can (sanitize) answered 1500/1500 (0x123 -> 0x124, 0.44 / 0.69 / 2.10 ms),
+  TEC/REC 0, 0 UB. The 5 V feed gave a steady 41 mA on a nearly idle bus, the data sheet says 8-12 mA for the chip alone
+  (the panel was off the bus by then): IC30 may have taken damage, compare with a healthy one. `lec 5` = pin 4 has no (or a wrong) supply: look there first.
 - Supply 2026-10-06: bench transformer 12 or 18 V AC (dominic not sure); 07_adc_vin reads ~18.1 V unregulated = fits 12
   V AC (17 V peak, ~19 V unloaded, minus two bridge diodes), not 18 V AC (~24-26 V): `Scaling::inputMillivolts` looks
   right; a meter on the rectifier output would confirm.
